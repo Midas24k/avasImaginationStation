@@ -1,0 +1,13 @@
+{
+  "name": "avas-imagination-station",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write index.html style.css app.js tests/*.cjs playwright.config.cjs",
+    "format:check": "prettier --check index.html style.css app.js tests/*.cjs playwright.config.cjs",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "prettier": "3.10.3"
+  }
+}
