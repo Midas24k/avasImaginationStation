@@ -44,6 +44,7 @@ test("invalid saved data is ignored", async ({ page }) => {
 });
 
 test("blocked storage allows coloring and SVG download", async ({ page }) => {
+  // Block storage before app.js runs to exercise both restore and save failures.
   await page.addInitScript(() => {
     Object.defineProperty(window, "localStorage", {
       get() {
