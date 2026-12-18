@@ -175,6 +175,6 @@ dialog.addEventListener("click", (e) => {
 // showModal supplies modal focus handling and the browser's Escape-to-close behavior.
 document.querySelector("#grownups").onclick = () => {
   content.innerHTML =
-    '<p class="eyebrow">FOR THE GROWN-UPS</p><h2 id="dialog-title">Big imagination.<br>Simple beginnings.</h2><p>Dreamberry Street is available on Amazon. Our shop buttons open the book’s Amazon listing in a new tab, where you can see current pricing and complete your purchase.</p><p>The coloring activity runs in your browser. It does not ask for a name, email, photo, or account. Your coloring progress is saved in this browser when storage is available. Saved artwork downloads to your device.</p><p>Visit Amazon for book details, current pricing, availability, and delivery information.</p>';
+    '<p class="eyebrow">FOR THE GROWN-UPS</p><h2 id="dialog-title">Big imagination.<br>Simple beginnings.</h2><p>Dreamberry Street Girls is available on Amazon. Our shop buttons open the book’s Amazon listing in a new tab, where you can see current pricing and complete your purchase if you would like to support Ava’ s Imagination Station.</p><p>The coloring activity runs in your browser. It does not ask for a name, email, photo, or account. Your coloring progress is saved in this browser when storage is available. Saved artwork downloads to your device.</p><p>Visit Amazon for book details, current pricing, availability, and delivery information.</p>';
   dialog.showModal();
 };

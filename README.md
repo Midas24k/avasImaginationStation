@@ -17,15 +17,11 @@ Then open http://localhost:8000. No npm installation, build step, API keys, or b
 - `index.html`: page content and sections
 - `style.css`: styling and responsive layouts
 - `app.js`: coloring activity, SVG download, and informational dialog
-- `assets/`: book cover and both Ava avatars
+- `assets/`: book cover (the page uses the 400px and 800px versions; the full-size file is the original to regenerate them from), both Ava avatars, the favicon and home-screen icon, and `social-preview.jpg` (the 1200×630 image shown when the site link is shared)
 
-## Upload to a repository
+## Deploy
 
-1. Extract this ZIP.
-2. Upload the contents of this folder to your repository, keeping `assets/` intact.
-3. Keep `index.html` at the repository root.
-
-For a static host, publish the repository root. No build command is needed. For GitHub Pages, configure deployment from the desired branch and its root folder.
+This repository deploys to GitHub Pages automatically. In the repository’s **Settings → Pages**, set the build and deployment source to **GitHub Actions**. The workflow publishes the repository root whenever changes are pushed to `main`; you can also run it from the **Actions** tab. No build command or secrets are needed. Keep `index.html` at the root and `assets/` intact.
 
 ## Editing
 
@@ -35,11 +31,9 @@ The coloring activity works in the browser and saves artwork as an SVG file. Col
 
 ## Domain
 
-The new custom domain is not configured in this export. Connect your purchased domain through your selected hosting provider after deployment.
+The custom domain is not configured yet. Connect it through your hosting provider after deployment. Then, in `index.html`, change the `og:image` path to a full URL on that domain (for example `https://example.com/assets/social-preview.jpg`) and add a matching `og:url` tag; most sites that build link previews ignore relative image paths.
 
-## Export
-
-Exported December 17, 2026 from source commit `5c88e1b8b26c5807b6590fcc86dfdede6e7d0a96`. Includes the Imagination Station rename, Meet Ava directly after the landing section, the actual book cover, and Amazon calls to action. Hosting-specific identifiers, credentials, and Git history are excluded.
+If you replace the book cover, regenerate the smaller versions too, for example with `cwebp -q 80 -resize 800 0 cover.webp -o cover-800.webp`.
 
 ## Optional development checks
 

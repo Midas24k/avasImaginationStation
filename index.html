@@ -8,6 +8,32 @@
       content="Ava’s Imagination Station: a little place for big ideas. Explore Dreamberry Street and make a little color magic."
     />
     <title>Ava’s Imagination Station</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/Favicon.png"
+    />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <meta name="theme-color" content="#fffcfb" />
+    <!-- Link previews. Most sites that build previews need absolute URLs:
+         once the custom domain is live, prefix the image path with it
+         (for example https://example.com/assets/social-preview.jpg) and add og:url. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ava’s Imagination Station" />
+    <meta property="og:title" content="Ava’s Imagination Station" />
+    <meta
+      property="og:description"
+      content="Explore Dreamberry Street Girls, a coloring book about creativity, confidence, and big dreams, and make a little color magic."
+    />
+    <meta property="og:image" content="assets/social-preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="The Dreamberry Street Girls coloring book cover beside the title"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -142,7 +168,12 @@
             rel="noopener noreferrer"
             aria-label="Shop Dreamberry Street Girls on Amazon (opens in a new tab)"
             ><img
-              src="assets/dreamberry-street-girls-cover.webp"
+              src="assets/dreamberry-street-girls-cover-800.webp"
+              srcset="
+                assets/dreamberry-street-girls-cover-400.webp 400w,
+                assets/dreamberry-street-girls-cover-800.webp 800w
+              "
+              sizes="300px"
               alt="Dreamberry Street Girls coloring book cover, featuring girls jumping rope and drawing a chalk rainbow on a neighborhood sidewalk"
               width="1570"
               height="2048"
@@ -235,7 +266,10 @@
       </section>
     </main>
     <footer>
-      <a class="brand" href="#home"
+      <a
+        class="brand"
+        href="#home"
+        aria-label="Ava’s Imagination Station, back to top"
         ><span class="brand-icon">a<span>✦</span></span
         ><span
           >Ava’s<span class="brand-small">IMAGINATION STATION</span></span
@@ -245,7 +279,7 @@
       <button id="grownups" class="text-link">For the grown-ups</button>
       <div class="footer-bottom">
         <span>© 2026 Ava’s Imagination Station</span
-        ><span>Dreamberry Street • Now available on Amazon</span>
+        ><span>Dreamberry Street Girls • Now available on Amazon</span>
       </div>
     </footer>
     <dialog id="info-dialog" aria-labelledby="dialog-title">
